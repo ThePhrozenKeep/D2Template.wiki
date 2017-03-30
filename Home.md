@@ -1,3 +1,4 @@
 # D2Template Core Documentation
 
 * [Injection Methods](https://github.com/olivier-verville/D2Template/wiki/Injection-Methods)
+* [Core Files Overview](https://github.com/olivier-verville/D2Template/wiki/Core-Files-Overview)
