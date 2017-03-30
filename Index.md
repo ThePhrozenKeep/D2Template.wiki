@@ -4,3 +4,11 @@
 * [Core Files Overview](https://github.com/olivier-verville/D2Template/wiki/Core-Files-Overview)
 * [Declaring Patches](https://github.com/olivier-verville/D2Template/wiki/Declaring-Code-Patches)
 * [Declaring Pointers](https://github.com/olivier-verville/D2Template/wiki/Declaring-Pointers)
+
+## Tutorials
+
+None Currently
+
+## Plugins/Tools
+
+None Currently
