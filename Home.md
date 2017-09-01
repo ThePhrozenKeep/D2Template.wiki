@@ -13,3 +13,7 @@ None Currently
 ## Plugins/Tools
 
 None Currently
+
+## Open Source Projects using D2Template
+
+* [Slash Diablo](https://github.com/IAmTrial/SlashDiablo-HD-DLL)
